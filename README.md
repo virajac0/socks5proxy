@@ -10,4 +10,8 @@ A lightweight, concurrent SOCKS5 proxy server written in Go. This tool acts as a
 go run main.go
 ```
 
-2. Configure Your Browser: Go to Settings > Network Settings --> Select Manual Proxy Configuration --> Set SOCKS Host and Port 1080 --> Ensure SOCKS v5 and Proxy DNS when using SOCKS v5
+2. Browser Configuration
+  * Go to Settings > Network Settings
+  * Select Manual Proxy Configuration
+  * Set SOCKS Host and Port to 1080
+  * Ensure SOCKS v5 and Proxy DNS when using SOCKS v5 are checked
